@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner-direct-single.svg)](https://stand-with-ukraine.pp.ua)
+
 # Trypillia Compiler
 
 [![CI](https://github.com/ChernegaSergiy/php-elf-compiler/actions/workflows/ci.yml/badge.svg)](https://github.com/ChernegaSergiy/php-elf-compiler/actions/workflows/ci.yml)
